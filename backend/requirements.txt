@@ -1,0 +1,11 @@
+fastapi>=0.115.0,<1.0.0
+uvicorn[standard]>=0.32.0,<1.0.0
+python-multipart>=0.0.12
+pillow>=10.4.0
+
+# Optional: uncomment below when enabling real InsightFace + GFPGAN GPU/CPU inference
+# numpy>=1.26.0
+# opencv-python-headless>=4.10.0
+# onnxruntime-gpu>=1.19.0
+# insightface>=0.7.3
+# gfpgan>=1.3.8

@@ -1,0 +1,59 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+migrate_working_dir/
+
+# IntelliJ / VS Code
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+
+# Flutter / Dart
+app/.dart_tool/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/.packages
+app/.pub-cache/
+app/.pub/
+app/build/
+app/coverage/
+app/lib/generated_plugin_registrant.dart
+
+# Android
+app/android/local.properties
+app/android/key.properties
+app/android/*.jks
+app/android/*.keystore
+app/android/app/*.jks
+app/android/app/*.keystore
+app/android/.gradle/
+app/android/captures/
+app/android/app/debug/
+app/android/app/profile/
+app/android/app/release/
+
+# Keep Gradle wrapper files tracked (CI uses them directly)
+!app/android/gradle/wrapper/gradle-wrapper.properties
+!app/android/gradle/wrapper/gradle-wrapper.jar
+
+# Release artifacts
+dist/
+*.apk
+*.aab
+
+# Python backend
+backend/__pycache__/
+backend/*.pyc
+backend/.venv/
+backend/venv/
+backend/.env
+backend/tmp/

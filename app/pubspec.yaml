@@ -1,0 +1,30 @@
+name: faceswap_studio
+description: "Open-source AI Face Swap Android app with Cloud FastAPI mode and reserved local ONNX Runtime pipeline."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  dio: ^5.7.0
+  image_picker: ^1.1.2
+  shared_preferences: ^2.3.5
+  # Pinned to 2.3.x for Flutter 3.35 / Dart 3.9 compatibility (gal 3.x requires Dart 3.11)
+  gal: ^2.3.0
+  # Pinned to 11.x for AGP 8.7.3 / Kotlin 2.1.0 compatibility (share_plus 12.x requires AGP 8.12.1 / Kotlin 2.2.0)
+  share_plus: '>=11.0.0 <12.0.0'
+  video_player: ^2.9.2
+  path_provider: ^2.1.5
+  path: ^1.9.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
