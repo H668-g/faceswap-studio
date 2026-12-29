@@ -58,7 +58,7 @@
 │   ├── pubspec.yaml               # 依赖与版本锁定（适配 Flutter 3.35.0）
 │   ├── analysis_options.yaml      # Dart 静态检查规则
 │   ├── android/                   # Android Gradle Kotlin DSL 与权限配置
-│   │   ├── settings.gradle.kts    # AGP 8.7.3 / Kotlin 2.1.0 插件声明
+│   │   ├── settings.gradle.kts    # AGP 8.9.1 / Kotlin 2.1.0 插件声明
 │   │   ├── build.gradle.kts
 │   │   ├── gradle.properties
 │   │   ├── gradle/wrapper/
