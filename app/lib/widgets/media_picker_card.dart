@@ -236,7 +236,7 @@ class MediaPickerCard extends StatelessWidget {
               child: Image.file(
                 File(media.path),
                 fit: BoxFit.cover,
-                errorBuilder: (_, _, _) => const Center(
+                errorBuilder: (context, error, stackTrace) => const Center(
                   child: Icon(
                     Icons.broken_image_outlined,
                     color: AppColors.textMuted,

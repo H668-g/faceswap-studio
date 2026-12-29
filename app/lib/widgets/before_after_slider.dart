@@ -49,7 +49,7 @@ class _BeforeAfterSliderState extends State<BeforeAfterSlider> {
                 Image.file(
                   File(widget.afterImagePath),
                   fit: BoxFit.contain,
-                  errorBuilder: (_, _, _) => const Center(
+                  errorBuilder: (context, error, stackTrace) => const Center(
                     child: Text('结果图加载失败'),
                   ),
                 ),
@@ -59,7 +59,7 @@ class _BeforeAfterSliderState extends State<BeforeAfterSlider> {
                   child: Image.file(
                     File(widget.beforeImagePath),
                     fit: BoxFit.contain,
-                    errorBuilder: (_, _, _) => const Center(
+                    errorBuilder: (context, error, stackTrace) => const Center(
                       child: Text('原图加载失败'),
                     ),
                   ),

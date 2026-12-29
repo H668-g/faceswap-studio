@@ -210,7 +210,7 @@ class _ResultPageState extends State<ResultPage> {
         child: Image.file(
           File(path),
           fit: BoxFit.contain,
-          errorBuilder: (_, _, _) => const Center(
+          errorBuilder: (context, error, stackTrace) => const Center(
             child: Text('图片加载失败'),
           ),
         ),
